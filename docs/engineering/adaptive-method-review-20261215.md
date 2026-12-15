@@ -21,3 +21,7 @@ Before material discovery, development, audit, correction or promotion inspect a
 - https://developer.android.com/training/testing/fundamentals
 - https://www.w3.org/WAI/test-evaluate/
 - https://csrc.nist.gov/Projects/ssdf
+
+## Worked lifecycle and user qualification (NOT_RUN)
+
+Use AGENTS.md and its engineering constitution; inspect core-data, feature editor/export and existing Room schemas/tests before changes. Fixture: import a three-page synthetic document; revoke access to one source before copy completion. Expected: no silent two-page success, original external URI unchanged, no partial import committed as complete; if rollback required inspect DB and private artifact state. Valid rotation/crop or OCR layout alternatives may pass provided page identity/order, content and declared quality are preserved. Test process interruption, migration from a supported old schema, export reopen/page count, and source/cache separation. Do not require exact rendered pixels for equivalent UI. Compare current implementation against minimal fix; prefer existing native instrumentation and unit tests, evaluate actual device camera/OCR, TalkBack/RTL/font scaling separately. Record app/build/device/API, fixture hashes, output read-back, latency/memory, missing coverage and reviewer task success. No new backend, source deletion, CI or release claim. [Android testing](https://developer.android.com/training/testing/fundamentals).
